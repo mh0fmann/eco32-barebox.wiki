@@ -5,7 +5,7 @@ or the SDcard available on the different fpga board.
 
 Currently only one single board is support which is the generic board for the simulator
 
-This Port is currently under heavy development but is functional to date.
+This port is currently under heavy development but is functional to date.
 
 If you have any questions (or are eager to contribute to this
 project), don't hesitate to contact me by email to
