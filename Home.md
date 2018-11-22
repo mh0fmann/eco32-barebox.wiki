@@ -12,15 +12,12 @@ or join #eco32-linux on irc.quakenet.org
 
 ### Build an use Barebox for ECO32
 
-In order to build and use the port download the source. For a more easy build environment define verious build variables first
-```
-export ARCH=eco32
-export CROSS_COMPILE=<corss-compiler prefix>
-```
+Firts download the source.
+
 Now from the top-level source directory barebox can be build with a simple
 ```
-make defconfig
-make
+make ARCH=eco32 defconfig
+make ARCH=eco32 CROSS_COMPILE=<toolchain prefix>
 ```
 If you want to build a ready to go Barebox partition image that can be loaded by the original ECO32 stage 2 bootloader use
 ```
