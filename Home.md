@@ -10,7 +10,7 @@ Martin.Hofman@mni.thm.de
 
 or join #eco32-linux on irc.quakenet.org
 
-### Build an use Barebox for ECO32
+### Build and use Barebox for ECO32
 
 Firts download the source.
 
