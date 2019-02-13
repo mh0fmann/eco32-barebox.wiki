@@ -1,4 +1,4 @@
-## ECO32 Barebox port
+## ECO32 Barebox Port
 
 This is the official ECO32 Barebox port which in future will be used to boot the available Linux port from either the harddrive or the SDcard available on the different fpga boards.# 
 
