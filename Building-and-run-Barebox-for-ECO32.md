@@ -23,9 +23,9 @@ If you want to use Barebox as an alternative stage 2 bootloader use
 ```
 make ARCH=eco32 CROSS_COMPILE=<toolchain prefix> barebox.mbootblk
 ```
-instead
+instead.
 
-Depending on your choosen target you will get one or more of the following outputs:
+Depending on your chosen target you will get one or more of the following outputs:
 
 * barebox (barebox elf binary)
 * barebox.bin (raw binary that can be loaded directly in the simulator)
