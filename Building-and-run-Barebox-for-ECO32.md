@@ -1,5 +1,5 @@
 ### Dependencies
-Befor building Barebox for ECO32 make sure you have done the following steps:
+Before building Barebox for ECO32 make sure you have done the following steps:
 
 * Building Binutils for ECO32
 * Building at least stage 1 GCC for ECO32
