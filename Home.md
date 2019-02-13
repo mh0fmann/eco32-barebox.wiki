@@ -1,14 +1,13 @@
-This is the official ECO32 Barebox Port which in future will be used to boot the available Linux port from either the harddrive
-or the SDcard available on the different fpga boards.
+## ECO32 Barebox port
 
-This port is currently under heavy development but is functional to date.
+This is the official ECO32 Barebox port which in future will be used to boot the available Linux port from either the harddrive or the SDcard available on the different fpga boards.# 
 
 If you have any questions (or are eager to contribute to this
 project), don't hesitate to contact me by email to
 
 Martin.Hofman@mni.thm.de
 
-or join #eco32-linux on irc.quakenet.org
+or join #eco32 on irc.quakenet.org
 
 ## ECO32
 ECO32 is a simple, fast 32-bit processor that runs C code, currently
