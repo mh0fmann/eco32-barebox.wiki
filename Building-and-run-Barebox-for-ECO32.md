@@ -8,7 +8,7 @@ GCC and Binutils are required to build Barebox from source.
 
 ### Building Barebox for ECO32
 
-Firts download the source.
+First download the source.
 
 Now from the top-level source directory Barebox can be build with a simple
 ```
