@@ -17,11 +17,11 @@ make ARCH=eco32 CROSS_COMPILE=<toolchain prefix>
 ```
 If you want to build a ready to go Barebox partition image that can be loaded by the original ECO32 stage 2 bootloader use
 ```
-make barebox.pbootblk
+make ARCH=eco32 CROSS_COMPILE=<toolchain prefix> barebox.pbootblk
 ```
 If you want to use Barebox as an alternative stage 2 bootloader use
 ```
-make barebox.mbootblk
+make ARCH=eco32 CROSS_COMPILE=<toolchain prefix> barebox.mbootblk
 ```
 instead
 
